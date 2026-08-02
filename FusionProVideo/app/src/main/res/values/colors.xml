@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Primary Colors -->
+    <color name="primary">#FF2196F3</color>
+    <color name="primary_dark">#FF1976D2</color>
+    <color name="primary_light">#FFBBDEFB</color>
+    
+    <!-- Accent Colors -->
+    <color name="accent">#FFFF5722</color>
+    <color name="record_red">#FFFF0000</color>
+    <color name="record_inactive">#FF424242</color>
+    
+    <!-- Background Colors -->
+    <color name="background">#FF000000</color>
+    <color name="surface">#FF1A1A1A</color>
+    <color name="surface_variant">#FF2D2D2D</color>
+    
+    <!-- Text Colors -->
+    <color name="on_primary">#FFFFFFFF</color>
+    <color name="on_surface">#FFFFFFFF</color>
+    <color name="on_surface_medium">#B3FFFFFF</color>
+    <color name="on_surface_disabled">#66FFFFFF</color>
+    
+    <!-- UI Element Colors -->
+    <color name="divider">#FF404040</color>
+    <color name="overlay_background">#CC000000</color>
+    <color name="control_background">#E61A1A1A</color>
+    
+    <!-- Status Colors -->
+    <color name="success">#FF4CAF50</color>
+    <color name="warning">#FFFFC107</color>
+    <color name="error">#FFF44336</color>
+    
+    <!-- Histogram Colors -->
+    <color name="histogram_red">#FFFF0000</color>
+    <color name="histogram_green">#FF00FF00</color>
+    <color name="histogram_blue">#FF0088FF</color>
+    <color name="histogram_luma">#FFFFFFFF</color>
+    
+    <!-- Focus Peaking -->
+    <color name="focus_peaking">#FF00FF00</color>
+    
+    <!-- Zebras -->
+    <color name="zebra_overlay">#80FF0000</color>
+    
+    <!-- Grid -->
+    <color name="grid_lines">#4DFFFFFF</color>
+</resources>
